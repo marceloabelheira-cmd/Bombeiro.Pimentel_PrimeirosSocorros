@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primeiros Socorros com o Bombeiro Pimentel · Painel de Vídeos</title>
+<meta name="description" content="8 videoaulas de Primeiros Socorros com o Bombeiro Pimentel, com os assuntos de cada aula marcados no tempo do vídeo.">
+<style>
+:root{--navy:#0B2545;--navy2:#13315C;--orange:#FF6E1F;--lblue:#B0C8E0;--bg:#F4F6F9;--card:#fff;--txt:#1C2B3F;--mut:#5B6676;--line:#D5DCE6;--red:#DC2626;--ok:#0F8A5F;--blue:#2896E1}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,Helvetica,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5}
+header{position:sticky;top:0;z-index:50;background:var(--navy);border-bottom:4px solid var(--orange)}
+.hd{max-width:1280px;margin:0 auto;padding:10px 16px;display:flex;gap:14px;align-items:center}
+.k{color:var(--orange);font-size:11px;letter-spacing:.9px;text-transform:uppercase;font-weight:700}
+h1{margin:2px 0 0;color:#fff;font-size:19px;line-height:1.25}
+.sp{flex:1}
+.dt{color:var(--lblue);font-size:12px;text-align:right}
+nav{background:var(--navy2);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+nav .in{max-width:1280px;margin:0 auto;padding:0 10px;display:flex}
+nav button{background:none;border:0;border-bottom:3px solid transparent;color:#C9D8EA;font:600 13.5px "Segoe UI",Arial;padding:11px 12px;cursor:pointer;display:flex;gap:7px;align-items:center}
+nav button .n{background:rgba(255,255,255,.15);color:#fff;min-width:21px;height:21px;border-radius:50%;font-size:11.5px;display:inline-flex;align-items:center;justify-content:center}
+nav button.on{color:#fff;border-bottom-color:var(--orange)}
+nav button.on .n{background:var(--orange)}
+main{max-width:1280px;margin:0 auto;padding:18px 16px 40px}
+.tela{display:none;animation:fd .25s}.tela.on{display:block}
+@keyframes fd{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+h2{color:var(--navy);margin:0 0 4px;font-size:23px;line-height:1.25}
+h3{color:var(--navy);margin:22px 0 10px;font-size:17px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:14.5px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy),var(--navy2) 55%,#1d4a80);border-radius:16px;padding:26px 24px;color:#fff;margin-bottom:18px}
+.hero:after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;background:rgba(255,110,31,.22)}
+.hero .k{margin-bottom:6px;position:relative}.hero h2{color:#fff;font-size:29px;line-height:1.2;max-width:780px;position:relative}
+.hero p{color:#D6E2F0;max-width:780px;margin:10px 0 0;position:relative;font-size:15.5px}
+.cruz{position:absolute;right:46px;top:50%;transform:translateY(-50%);width:120px;height:120px;border-radius:24px;background:#fff;display:grid;place-items:center;z-index:2;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.cruz:before,.cruz:after{content:"";position:absolute;background:var(--red);border-radius:6px}.cruz:before{width:30px;height:82px}.cruz:after{width:82px;height:30px}
+.facts{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px;position:relative}
+.facts div{font-size:14px}.facts span{display:block;color:var(--lblue);font-size:10.5px;text-transform:uppercase;letter-spacing:.7px}
+.grid{display:grid;gap:14px}.g4{grid-template-columns:repeat(4,1fr)}
+.kpi{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font-size:27px;color:var(--navy);line-height:1.1}.kpi span{font-size:11.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.5px}
+.emerg{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:12px;padding:12px 16px;margin:16px 0 4px}
+.emerg>b{color:var(--navy);font-size:14px;margin-right:4px}
+.tel{display:inline-flex;align-items:baseline;gap:6px;background:#FDECEC;border-radius:10px;padding:5px 12px;text-decoration:none;color:#7F1D1D}
+.tel strong{font-size:20px;color:var(--red)}.tel small{font-size:12.5px;font-weight:600}
+.ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.ac{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:.15s;display:flex;flex-direction:column}
+.ac:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(11,37,69,.14)}
+.th{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,var(--navy),var(--navy2));overflow:hidden}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th:after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:rgba(11,37,69,.72);color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center;padding-left:3px;border:2px solid rgba(255,255,255,.8)}
+.ac:hover .th:after{background:var(--orange)}
+.du{position:absolute;right:7px;bottom:7px;background:rgba(0,0,0,.78);color:#fff;font-size:11.5px;font-weight:700;border-radius:5px;padding:1px 6px;z-index:2}
+.na{position:absolute;left:8px;top:8px;background:var(--orange);color:#fff;font-size:11px;font-weight:800;border-radius:6px;padding:2px 8px;z-index:2;text-transform:uppercase;letter-spacing:.5px}
+.ac .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.ac h4{margin:0;color:var(--navy);font-size:16.5px;line-height:1.3}.ac p{margin:0;color:var(--mut);font-size:13.5px}
+.ac .ft{margin-top:auto;padding-top:4px}
+.chip{display:inline-block;background:#EEF3F9;color:var(--navy);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;margin:0 5px 4px 0}
+.nota{background:#F7F9FC;border-left:3px solid var(--orange);border-radius:6px;padding:10px 14px;font-size:13px;color:var(--mut);margin-top:18px}
+/* Tela da aula */
+.ahd{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+.ahd .num{flex:none;width:46px;height:46px;border-radius:12px;background:var(--orange);color:#fff;font-weight:800;font-size:21px;display:grid;place-items:center}
+.lay{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:16px;align-items:start}
+.pw{background:#000;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(11,37,69,.18)}
+.fr{position:relative;aspect-ratio:16/9}.fr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:var(--navy);padding:9px 12px}
+.pbar a,.pbar button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:6px 12px;font:600 12.5px "Segoe UI",Arial;cursor:pointer;text-decoration:none}
+.pbar a:hover,.pbar button:hover{background:var(--orange);border-color:var(--orange)}
+.pbar .agora{color:var(--lblue);font-size:12.5px;margin-left:auto}
+.caps{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.caps .ch{background:var(--navy2);color:#fff;padding:10px 14px;font-weight:700;font-size:14.5px;display:flex;justify-content:space-between;align-items:center}
+.caps .ch small{color:var(--lblue);font-weight:500;font-size:12px}
+.caps ol{list-style:none;margin:0;padding:6px;overflow:auto;max-height:520px}
+.caps li{display:flex;align-items:flex-start;gap:4px;border-radius:9px}
+.caps li button.cp{flex:1;display:flex;gap:10px;align-items:flex-start;text-align:left;background:none;border:0;padding:8px;font:14px "Segoe UI",Arial;color:var(--txt);cursor:pointer;border-radius:9px;line-height:1.35}
+.caps li button.cp:hover{background:#EEF3F9}
+.caps li .tm{flex:none;min-width:48px;text-align:center;background:#EEF3F9;color:var(--navy);font-weight:700;font-size:12.5px;border-radius:6px;padding:2px 6px;font-variant-numeric:tabular-nums}
+.caps li.now{background:#FFF1E8}.caps li.now .tm{background:var(--orange);color:#fff}.caps li.now button.cp{font-weight:600;color:var(--navy)}
+.caps li button.lk{flex:none;background:none;border:0;color:#8A96A6;cursor:pointer;padding:9px 8px;font-size:14px;border-radius:8px}
+.caps li button.lk:hover{color:var(--orange);background:#EEF3F9}
+.box2{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;margin-top:16px}
+.kb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px 10px}
+.kb h4{margin:0 0 8px;font-size:15.5px;color:var(--navy);display:flex;gap:8px;align-items:center}
+.kb ul{margin:0;padding-left:0;list-style:none}.kb li{position:relative;padding:0 0 8px 24px;font-size:14px}
+.kb.ok{border-top:4px solid var(--ok)}.kb.ok li:before{content:"✓";position:absolute;left:2px;top:0;color:var(--ok);font-weight:800}
+.kb.no{border-top:4px solid var(--red)}.kb.no li:before{content:"✕";position:absolute;left:2px;top:0;color:var(--red);font-weight:800}
+.desc{font-size:15px;color:var(--txt);margin:0 0 14px;max-width:900px}
+/* Busca */
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.bar input{flex:1;min-width:220px;border:1px solid var(--line);border-radius:10px;padding:11px 14px;font:inherit;background:#fff}
+.sug{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 14px}
+.sug button{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:4px 12px;font:600 12.5px "Segoe UI",Arial;cursor:pointer}
+.sug button:hover{background:var(--navy);color:#fff}
+.rg{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.rg .rh{display:flex;gap:10px;align-items:center;padding:10px 14px;background:#F7F9FC;border-bottom:1px solid var(--line);cursor:pointer}
+.rg .rh img{width:84px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--navy)}
+.rg .rh b{color:var(--navy);font-size:15px}.rg .rh small{display:block;color:var(--mut);font-size:12.5px}
+.rg .rl button{display:flex;gap:10px;width:100%;text-align:left;background:none;border:0;border-top:1px solid #EEF1F5;padding:9px 14px;font:14px "Segoe UI",Arial;color:var(--txt);cursor:pointer}
+.rg .rl button:first-child{border-top:0}
+.rg .rl button:hover{background:#FFF1E8}
+.rg .rl .tm{flex:none;min-width:48px;text-align:center;background:#EEF3F9;color:var(--navy);font-weight:700;font-size:12.5px;border-radius:6px;padding:2px 6px}
+mark{background:#FFE2CC;color:inherit;border-radius:3px;padding:0 1px}
+.empty{color:var(--mut);padding:20px;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:12px}
+.nv{display:flex;justify-content:space-between;gap:10px;margin-top:26px}
+.nv button{background:var(--navy);color:#fff;border:0;border-radius:9px;padding:9px 16px;font:600 13.5px "Segoe UI",Arial;cursor:pointer}
+.nv button:hover{background:var(--orange)}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:18px 16px 28px}
+footer a{color:var(--navy)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:9px 16px;border-radius:10px;font-size:13.5px;opacity:0;transition:.25s;z-index:300;pointer-events:none;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+#toast.on{opacity:1;transform:translateX(-50%)}
+@media(max-width:980px){.lay{grid-template-columns:1fr}.caps ol{max-height:none}.box2{grid-template-columns:1fr}}
+@media(max-width:820px){.g4{grid-template-columns:1fr 1fr}.hero h2{font-size:23px}.cruz{position:static;transform:none;width:64px;height:64px;border-radius:14px;margin-bottom:12px}.cruz:before{width:16px;height:44px}.cruz:after{width:44px;height:16px}}
+@media(max-width:560px){.dt{display:none}h1{font-size:16px}.hero{padding:20px 16px}.ag{grid-template-columns:1fr}h2{font-size:20px}.pbar .agora{width:100%;margin-left:0}.kb{padding:12px 14px 6px}}
+@media print{header,nav,.nv,.pbar,.lk{display:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hd">
+    <div><div class="k">Painel de Vídeos · Primeiros Socorros</div><h1>Primeiros Socorros com o Bombeiro Pimentel</h1></div>
+    <div class="sp"></div>
+    <div class="dt"><b>8 videoaulas</b> · assuntos marcados no tempo<br>Clique em um assunto para ir direto ao trecho</div>
+  </div>
+  <nav><div class="in" id="nav"></div></nav>
+</header>
+
+<main id="main">
+  <section class="tela" id="inicio">
+    <div class="hero">
+      <div class="cruz" aria-hidden="true"></div>
+      <div class="k">Série em vídeo · Cuidados e proteção à vida</div>
+      <h2>Aprenda a agir nos primeiros minutos de uma emergência</h2>
+      <p>Oito aulas do <b>Bombeiro Pimentel</b>, gravadas para quem cuida de alguém: pais, mães, avós, professores e babás. Cada aula está dividida em assuntos com o minuto em que começam. Clique no assunto e o vídeo vai direto para aquele ponto.</p>
+      <div class="facts" id="heF"></div>
+    </div>
+    <div class="grid g4" id="kpis"></div>
+    <div class="emerg"><b>Em uma emergência, ligue:</b>
+      <a class="tel" href="tel:193"><strong>193</strong><small>Corpo de Bombeiros</small></a>
+      <a class="tel" href="tel:192"><strong>192</strong><small>SAMU</small></a>
+      <a class="tel" href="tel:190"><strong>190</strong><small>Polícia Militar</small></a>
+      <a class="tel" href="tel:199"><strong>199</strong><small>Defesa Civil</small></a>
+    </div>
+    <h3>As aulas</h3>
+    <div class="ag" id="aulas"></div>
+    <div class="nota">As aulas foram gravadas em 2018. Os protocolos de primeiros socorros são revistos de tempos em tempos. Os vídeos ensinam a agir até o socorro chegar e não substituem um curso presencial nem o atendimento especializado.</div>
+  </section>
+
+  <section class="tela" id="busca">
+    <h2>Busca por assunto</h2>
+    <p class="sub">Procure um tema em todas as aulas (ex.: bebê, engasgo, nariz, cobra, cinto) e clique para assistir a partir daquele ponto.</p>
+    <div class="bar"><input id="q" type="search" placeholder="Digite um assunto…" autocomplete="off"></div>
+    <div class="sug" id="sug"></div>
+    <div id="res"></div>
+  </section>
+</main>
+<footer>Vídeos: série <b>Primeiros Socorros</b> do Bombeiro Pimentel, canal Clubinho Salva Vidas no YouTube (2018) · <a href="https://www.youtube.com/playlist?list=PLoyDzoK95biKAV_BTJ3MNdLu4xAyf3vQ-" target="_blank" rel="noopener">Playlist completa ↗</a><br>Painel organizado por Marcelo Abelheira · Os tempos de cada assunto podem variar alguns segundos.</footer>
+<div id="toast"></div>
+
+<script>
+// =====================================================================================
+// DADOS · uma entrada por aula; cap = [início m:ss, assunto]
+// =====================================================================================
+const PLAYLIST = 'https://www.youtube.com/playlist?list=PLoyDzoK95biKAV_BTJ3MNdLu4xAyf3vQ-';
+const AULAS = [
+{ id:'3dxr15fdux4', t:'Suporte Básico de Vida', curto:'Suporte Básico de Vida', dur:'15:32',
+  res:'Os conceitos que guiam todo o curso: avaliação da cena, pedido de ajuda e reanimação cardiopulmonar em adultos, crianças e bebês.',
+  cap:[['0:00','Abertura: para quem é o curso'],['0:26','O que são primeiros socorros e suporte básico de vida'],['1:13','A vida do ponto de vista biológico: células, oxigênio e glicose'],['2:32','Cérebro, coração e pulmões: os mais sensíveis à falta de oxigênio'],['3:13','Avaliação da cena · 1) segurança do local'],['4:18','Avaliação da cena · 2) descobrir o que houve'],['5:09','Avaliação da cena · 3) número de vítimas'],['5:40','Avaliação da cena · 4) pedir ajuda (193, 192, 190, 199)'],['7:00','Abordagem da vítima: nível de consciência (A-V-I)'],['7:41','Queda da língua e abertura das vias aéreas'],['8:13','RCP no adulto: ponto, postura e 30 compressões'],['8:53','Ventilação: 2 insuflações (sequência 30 por 2)'],['9:41','RCP em criança de 1 a 8 anos'],['11:02','RCP em bebê (menos de 1 ano)'],['12:17','Quanto ar soprar em cada idade e o risco de barotrauma'],['13:22','Superfície plana e rígida: nunca sobre colchão'],['14:01','Ritmo: 100 a 120 compressões por minuto'],['14:33','O que a RCP consegue fazer e a importância do socorro especializado']],
+  chave:['Antes de tocar na vítima, avalie a cena: segurança, o que houve, quantas vítimas e pedido de ajuda.','Números de emergência: 193 Bombeiros, 192 SAMU, 190 Polícia Militar e 199 Defesa Civil.','Nível de consciência: A (acordado), V (responde à voz), I (inconsciente).','Adulto: mãos no centro do peito, na linha entre os mamilos, 30 compressões de 5 a 6 cm e 2 insuflações.','Criança de 1 a 8 anos: uma mão só e ar suficiente apenas para o peito subir.','Bebê: dois dedos, um dedo abaixo da linha dos mamilos; a boca cobre boca e nariz e sopra só o ar das bochechas.','Ritmo de 100 a 120 compressões por minuto, sobre superfície plana e rígida.'],
+  evite:['Socorrer sem garantir a sua própria segurança.','Fazer a massagem em cima de cama ou colchão.','Esquecer de pedir ajuda: a RCP mantém o cérebro vivo até o socorro chegar, mas sozinha não traz a pessoa de volta.'] },
+{ id:'51SnA1xzUtg', t:'Sufocamento (engasgo)', curto:'Sufocamento', dur:'12:17',
+  res:'O que é a obstrução das vias aéreas, como diferenciar a parcial da total e as manobras para adultos, crianças e bebês.',
+  cap:[['0:00','Introdução: da parada cardíaca à parada respiratória'],['0:57','O que são as vias aéreas (explicação com manequim)'],['2:45','Traqueia e esôfago: por que a pessoa engasga'],['3:25','Quem corre mais risco de engasgar'],['4:16','A epiglote, o “portão” entre o ar e o alimento'],['4:49','O que nunca fazer: dedo na garganta, miolo de pão, água'],['6:01','Simulação: obstrução parcial (a pessoa tosse e fala)'],['7:18','Simulação: obstrução total (a pessoa não consegue falar)'],['7:48','Manobra no adulto: posição e ponto acima do umbigo'],['8:03','Como o diafragma funciona e por que a manobra expulsa o objeto'],['9:17','Se a vítima desmaiar: deitar no chão e agir como na parada'],['9:46','Crianças de 1 a 10 anos'],['10:30','Bebês: 5 tapotagens nas costas e 5 compressões no peito'],['12:06','Repetir até desobstruir, com o socorro a caminho']],
+  chave:['Engasgo é obstrução das vias aéreas: o alimento foi para a traqueia, não para o esôfago.','Obstrução parcial (a pessoa tosse ou fala): incentive a tosse e leve ao hospital.','Obstrução total (não fala): avise que vai ajudar, fique atrás, mão fechada acima do umbigo e compressões para dentro e para cima.','Se a vítima desmaiar, coloque-a no chão e atue como numa parada respiratória.','Criança de 1 a 10 anos: a mesma manobra, abaixando-se à altura dela e com menos força.','Bebê: apoiado no antebraço, cabeça mais baixa (cerca de 45°), 5 tapotagens nas costas e 5 compressões no peito, repetindo.'],
+  evite:['Bater nas costas de quem tem obstrução parcial: o objeto pode descer e virar obstrução total.','Enfiar o dedo na garganta para provocar vômito.','Dar miolo de pão ou água.'] },
+{ id:'zPXxpn2SPjA', t:'Afogamento', curto:'Afogamento', dur:'10:13',
+  res:'Prevenção, como reconhecer quem está se afogando, o resgate seguro e o que fazer em cada um dos 6 graus de afogamento.',
+  cap:[['0:00','Introdução'],['0:23','Prevenção: natação desde cedo'],['1:08','O que é afogamento (aspiração de água)'],['2:00','Por que não comprimir a barriga para “tirar a água”'],['2:24','Como reconhecer uma criança se afogando'],['3:09','Não entre nadando: ofereça algo que flutue e peça ajuda'],['3:57','Retirada da vítima da água'],['4:26','Grau 1: só tosse'],['5:02','Grau 2: pouca espuma; posição lateral sobre o lado direito'],['5:52','Grau 3: muita espuma'],['6:25','Grau 4: muita espuma e pulso alterado'],['7:07','Grau 5: parada respiratória; 5 insuflações de resgate'],['8:18','Grau 6: parada cardiorrespiratória; 30 compressões e 2 insuflações'],['9:23','Pedir ajuda: a peça-chave da sobrevivência']],
+  chave:['Prevenção: matricule a criança na natação o quanto antes.','Afogamento é aspiração de água: a água ocupou o lugar do ar.','Quem se afoga geralmente não grita: acena ou se debate na água.','Ofereça algo que flutue (boia, garrafa PET, tampa de isopor) e chame um guarda-vidas.','Grau 1 (só tosse): sente a vítima e aqueça. Graus 2 a 4 (espuma): posição lateral sobre o lado direito e socorro médico.','Grau 5 (sem respiração): abra as vias aéreas e faça 5 insuflações.','Grau 6 (sem respiração e sem pulso): após as 5 insuflações, 30 compressões e 2 insuflações até o socorro chegar.'],
+  evite:['Entrar nadando para agarrar a vítima: ela pode afogar você também.','Comprimir a barriga para “tirar a água”.','Brincar de fingir afogamento.'] },
+{ id:'X1igl_i5ev4', t:'Hemorragia', curto:'Hemorragia', dur:'16:46',
+  res:'O que é o sangramento, como reconhecer a hemorragia interna e como conter a externa. Inclui sangramento nasal, objetos cravados e AVC.',
+  cap:[['0:00','O sangue e seus componentes: as plaquetas e a coagulação'],['0:48','Hemorragia externa e hemorragia interna'],['1:12','Sangramento arterial e venoso: como diferenciar'],['2:48','Quanto sangue temos e como o corpo reage à perda'],['3:48','Como reconhecer uma hemorragia interna'],['4:54','Hemorragia externa: compressão direta com pano limpo'],['6:14','Compressão indireta (pontos de pressão)'],['7:08','Elevação do membro'],['7:31','Sangramento nasal: cabeça para frente'],['9:13','Nariz sangrando com líquido claro após trauma: sinal de alerta'],['10:16','Objeto cravado no corpo: nunca retire'],['11:57','Hemorragia interna: o que fazer'],['12:37','AVC: o que é e como acontece'],['14:36','Objeto cravado no olho: proteger e cobrir os dois olhos'],['15:54','Encerramento']],
+  chave:['Sangramento arterial: vermelho vivo e em jatos. Venoso: vermelho escuro e contínuo.','Sinais de hemorragia interna: pulso acelerado em repouso, palidez, unha que demora a voltar à cor, confusão.','Hemorragia externa: compressão direta com pano limpo; se não parar, compressão indireta e elevação do membro.','Sangramento nasal: cabeça para frente e aperte o nariz.','Sangue com líquido claro saindo do nariz após uma pancada: hospital imediatamente.','Objeto cravado: não retire; imobilize e chame o socorro.','Objeto no olho: proteja (por exemplo, com um copo) e cubra os dois olhos.'],
+  evite:['Pó de café, açúcar, sal, terra ou outras “receitas” no ferimento.','Inclinar a cabeça para trás no sangramento nasal.','Tentar retirar objetos cravados no corpo.'] },
+{ id:'V0LUCChyJaI', t:'Lesões musculoesqueléticas (fraturas)', curto:'Fraturas e lesões', dur:'15:48',
+  res:'Ossos, músculos, tendões e ligamentos; entorses, luxações e fraturas; lesões de coluna e como imobilizar com o que houver à mão.',
+  cap:[['0:00','O sistema musculoesquelético: esqueleto axial e apendicular'],['0:49','Funções: movimento e proteção dos órgãos'],['1:44','Ossos, músculos, tendões, ligamentos e medula óssea'],['3:28','Tipos de lesão: rompimento de ligamento, luxação e fratura'],['5:23','Na dúvida, trate tudo como fratura'],['6:01','Fratura fechada e fratura exposta'],['6:58','Fraturas que sangram muito: fêmur e bacia'],['7:44','Fratura de costela'],['8:21','Fratura de crânio e trauma na cabeça'],['9:06','Coluna vertebral e medula espinhal'],['11:23','Sinais de lesão na coluna: não movimente a vítima'],['11:48','Imobilização de perna com talas improvisadas'],['12:55','Materiais improvisados e a articulação acima e abaixo da lesão'],['13:45','Fratura de antebraço: tipoia'],['13:53','Suspeita de lesão na coluna: transporte só sem socorro especializado']],
+  chave:['Rompimento de ligamento, luxação e fratura se parecem (dor, inchaço, deformidade): na dúvida, trate como fratura.','A fratura exposta tem risco de infecção muito maior.','Fraturas de fêmur e de bacia podem causar grande perda de sangue.','Suspeite de lesão na coluna em quedas de altura e atropelamentos, ou se houver formigamento e dificuldade de mexer: não movimente a vítima.','Imobilize com talas improvisadas e protegidas, pegando a articulação acima e abaixo da lesão, e confira se as extremidades não ficam roxas.','Antebraço fraturado: imobilize com tipoia.'],
+  evite:['Manipular a fratura ou a vítima sem necessidade (o “segundo trauma”).','Levar quem tem suspeita de lesão na coluna no banco do carro sem imobilização.'] },
+{ id:'GMrcNljlCUU', t:'Queimaduras', curto:'Queimaduras', dur:'14:01',
+  res:'Prevenção em casa, as funções da pele, a classificação das queimaduras e o que fazer (e não fazer) no atendimento.',
+  cap:[['0:00','Prevenção de queimaduras em crianças: cozinha, álcool e produtos químicos'],['1:06','A pele, o maior órgão do corpo, e suas funções'],['2:12','As camadas da pele'],['2:43','Causas: térmicas, químicas e biológicas'],['3:33','Graus da queimadura: 1º, 2º (bolhas), 3º e 4º'],['5:25','O que mais importa no atendimento: a área queimada'],['6:23','Regra dos nove'],['6:49','Por que as crianças são mais vulneráveis'],['7:14','Queimadura extensa e perda de calor do corpo'],['7:51','O que fazer: água corrente'],['8:28','Queimaduras extensas (mais de 10% do corpo): resfriamento breve'],['9:25','Nada de água gelada, gelo, pasta de dente ou clara de ovo'],['10:52','Curativo seco e limpo'],['11:16','Queimadura química: remover o produto com bastante água'],['11:41','Retirar anéis, relógio, pulseiras e roupas'],['12:51','Resumo e encerramento']],
+  chave:['Prevenção: cabos das panelas para dentro e criança longe do fogão, do botijão, da churrasqueira e do álcool.','Graus: 1º vermelhidão; 2º bolhas; 3º atinge todas as camadas da pele (pode não doer no centro).','O que mais pesa na gravidade é a extensão da área queimada (regra dos nove); em crianças é ainda mais grave.','Resfrie a queimadura com água corrente em temperatura ambiente.','Queimaduras extensas (mais de 10% do corpo): resfriamento breve, de cerca de 1 minuto, para o corpo não perder temperatura.','Cubra com curativo seco e limpo e retire anéis, relógio, pulseiras e roupas que não estejam grudadas.','Queimadura química: remova o produto com bastante água e leve ao hospital.'],
+  evite:['Estourar as bolhas.','Usar gelo ou água gelada.','Pasta de dente, clara de ovo ou outras receitas caseiras.'] },
+{ id:'AvYm-JPVwtY', t:'Picadas de animais peçonhentos', curto:'Animais peçonhentos', dur:'20:19',
+  res:'Cobras, escorpiões, aranhas, abelhas e vespas: como evitar acidentes, como agir e por que o soro é o único tratamento.',
+  cap:[['0:00','Animal venenoso e animal peçonhento: a diferença'],['1:03','Cobras: por que os acidentes estão aumentando'],['1:58','Como a serpente percebe o ambiente: vibração, calor e olfato'],['3:37','Por que a cobra ataca e o alcance do bote'],['4:42','Os 4 gêneros do Brasil: jararaca, cascavel, surucucu e coral'],['6:14','Como identificar uma cobra peçonhenta e a exceção da coral'],['7:27','A ação do veneno: jararaca e cascavel'],['8:54','O que não fazer: cortar, chupar, dar bebida'],['9:26','O que fazer: lavar, proteger e manter a vítima imóvel'],['11:33','O soro antiofídico: identificar a cobra'],['12:12','Escorpiões'],['13:30','Aranha-marrom'],['15:14','Armadeira'],['16:44','Viúva-negra'],['17:56','Abelhas, marimbondos e vespas'],['18:49','Alergia e choque anafilático']],
+  chave:['Peçonhento é o animal que injeta veneno por presas ou ferrões.','A serpente evita o contato: não tente matá-la; afaste-se e, se estiver na sua casa, chame o socorro para recolhê-la.','Lave o local com água e sabão, proteja o ferimento, faça só uma compressão leve e mantenha a vítima imóvel, com o membro abaixo do nível do coração.','O tratamento é o soro específico: se possível, fotografe ou identifique a cobra.','Escorpiões e aranhas: limpe, proteja, use compressa fria para a dor e leve ao hospital sem que a pessoa se movimente muito.','Crianças sofrem mais com o veneno: o socorro precisa ser ainda mais rápido.','Quem tem alergia a picadas de abelha ou vespa pode ter choque anafilático: hospital imediatamente.'],
+  evite:['Cortar, furar ou chupar o local da picada.','Dar bebida ou qualquer substância à vítima.','Deixar a vítima andar ou se movimentar.'] },
+{ id:'8S88nez7YkU', t:'Acidentes de trânsito', curto:'Trânsito', dur:'24:48',
+  res:'Prevenção e física do impacto: cinto, cadeirinha, os tipos de colisão e suas lesões, atropelamento, moto e como agir ao presenciar um acidente.',
+  cap:[['0:00','Introdução: acidentes de trânsito e crianças'],['0:47','Os três pilares: engenharia, fiscalização e educação'],['2:16','O carro como arma: “comigo não vai acontecer”'],['3:43','A física do impacto: as três colisões'],['4:35','Energia cinética: quanto mais rápido, mais “pesado”'],['6:16','Cinto de segurança, inclusive no banco de trás'],['7:20','Criança no colo e cadeirinhas'],['8:56','Colisão frontal: padrão “para baixo” (pernas, joelho, fêmur, bacia)'],['11:40','Colisão frontal: padrão “para cima” (cabeça, pescoço, tórax, abdômen)'],['14:59','O carona'],['15:22','Colisão lateral'],['16:11','Colisão traseira e o celular ao volante'],['17:27','Capotamento'],['18:24','Atropelamento'],['19:58','Acidentes de moto'],['21:53','Álcool e celular ao volante'],['22:43','Crianças pedestres: atravessar de mãos dadas'],['23:13','Se presenciar um acidente: sinalizar e acionar o socorro'],['23:50','Encerramento: cinto e airbag']],
+  chave:['Trânsito seguro se apoia em três pilares: engenharia, fiscalização e educação.','Quanto maior a velocidade, maior a energia do impacto: o corpo e os objetos soltos ficam muitas vezes mais “pesados”.','Cinto para todos, inclusive no banco de trás; crianças em cadeirinhas próprias para a idade.','Ninguém consegue segurar uma criança no colo numa batida.','A 60 km/h, 2 segundos olhando o celular são mais de 30 metros percorridos às cegas.','Ensine a criança a atravessar na faixa e de mãos dadas.','Ao presenciar um acidente: sinalize o local, não movimente as vítimas e acione o socorro.'],
+  evite:['Dirigir depois de beber ou usando o celular.','Andar sem cinto: com o airbag, isso pode ser fatal.'] }
+];
+const SUGESTOES = ['bebê','criança','RCP','engasgo','espuma','nariz','objeto cravado','coluna','bolhas','gelo','cobra','aranha','alergia','cinto','celular'];
+
+// =====================================================================================
+// CÓDIGO
+// =====================================================================================
+const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const secs = d => d.split(':').map(Number).reduce((a,b) => a*60+b, 0);
+const thumb = id => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const totS = AULAS.reduce((a,x) => a + secs(x.dur), 0), nCap = AULAS.reduce((a,x) => a + x.cap.length, 0);
+const hm = n => Math.floor(n/3600) + 'h' + String(Math.round(n%3600/60)).padStart(2,'0');
+function toast(m){ const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(toast.k); toast.k = setTimeout(() => t.classList.remove('on'), 2200); }
+
+// Telas das aulas
+const busca = $('#busca');
+AULAS.forEach((a,i) => {
+  const k = 'a'+(i+1), s = document.createElement('section'); s.className = 'tela'; s.id = k;
+  s.innerHTML = `<div class="ahd"><div class="num">${i+1}</div><div><div class="k">Aula ${i+1} de ${AULAS.length} · ${a.dur} · ${a.cap.length} assuntos</div><h2>${esc(a.t)}</h2></div></div>
+  <p class="desc">${esc(a.res)}</p>
+  <div class="lay">
+    <div class="pw"><div class="fr"><iframe id="pl-${k}" data-src="https://www.youtube-nocookie.com/embed/${a.id}?enablejsapi=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(a.t)}"></iframe></div>
+      <div class="pbar"><a href="https://www.youtube.com/watch?v=${a.id}" target="_blank" rel="noopener">Abrir no YouTube ↗</a><button onclick="copia('${k}',-1)">🔗 Copiar link da aula</button><span class="agora" id="ag-${k}">Escolha um assunto ao lado para começar</span></div></div>
+    <div class="caps"><div class="ch">Assuntos desta aula <small>clique para ir ao trecho</small></div>
+      <ol>${a.cap.map((c,j) => `<li data-s="${secs(c[0])}"><button class="cp" onclick="pula('${k}',${secs(c[0])})"><span class="tm">${c[0]}</span><span>${esc(c[1])}</span></button><button class="lk" title="Copiar link deste trecho" aria-label="Copiar link deste trecho" onclick="copia('${k}',${secs(c[0])})">🔗</button></li>`).join('')}</ol></div>
+  </div>
+  <div class="box2"><div class="kb ok"><h4>Pontos-chave da aula</h4><ul>${a.chave.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+  <div class="kb no"><h4>O que não fazer</h4><ul>${a.evite.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>`;
+  busca.before(s);
+});
+
+const TELAS = [['inicio','Início','⌂'], ...AULAS.map((a,i) => ['a'+(i+1), a.curto, i+1]), ['busca','Busca por assunto','🔍']];
+let cur = 0;
+$('#nav').innerHTML = TELAS.map(([id,t,n],i) => `<button data-i="${i}"><span class="n">${n}</span>${t}</button>`).join('');
+$('#nav').onclick = e => { const b = e.target.closest('button'); if (b) show(+b.dataset.i); };
+TELAS.forEach(([id], i) => { const a = TELAS[i-1], p = TELAS[i+1]; $('#'+id).insertAdjacentHTML('beforeend', `<div class="nv">${a ? `<button onclick="go('${a[0]}')">← ${a[1]}</button>` : '<span></span>'}${p ? `<button onclick="go('${p[0]}')">${p[1]} →</button>` : '<span></span>'}</div>`); });
+
+function show(i, push=true){
+  const ant = TELAS[cur][0]; if (P[ant] && P[ant].pauseVideo && ant !== TELAS[i][0]) try { P[ant].pauseVideo(); } catch(e){}
+  cur = i; const id = TELAS[i][0];
+  document.querySelectorAll('.tela').forEach(s => s.classList.toggle('on', s.id === id));
+  document.querySelectorAll('#nav button').forEach((b,k) => b.classList.toggle('on', k===i));
+  window.scrollTo(0,0); if (push) history.replaceState(null,'','#'+id);
+  const b = document.querySelector('#nav button.on'); if (b) b.scrollIntoView({block:'nearest',inline:'center'});
+  if (id[0] === 'a' && id !== 'a') monta(id);
+}
+const go = id => { const i = TELAS.findIndex(t => t[0] === id); if (i >= 0) show(i); };
+
+// Início
+$('#heF').innerHTML = [['Aulas',AULAS.length],['Duração total',hm(totS)],['Instrutor','Bombeiro Pimentel'],['Canal','Clubinho Salva Vidas']].map(f => `<div><span>${f[0]}</span>${esc(f[1])}</div>`).join('');
+$('#kpis').innerHTML = [[AULAS.length,'videoaulas'],[hm(totS),'de conteúdo'],[nCap,'assuntos marcados'],['4','números de emergência']].map(k => `<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+$('#aulas').innerHTML = AULAS.map((a,i) => `<div class="ac" onclick="go('a${i+1}')"><div class="th"><span class="na">Aula ${i+1}</span><img loading="lazy" src="${thumb(a.id)}" alt="" onerror="this.style.display='none'"><span class="du">${a.dur}</span></div><div class="bd"><h4>${esc(a.t)}</h4><p>${esc(a.res)}</p><div class="ft"><span class="chip">${a.cap.length} assuntos</span><span class="chip">${a.dur} min</span></div></div></div>`).join('');
+
+// Player (API do YouTube, com reserva por recarregar o iframe no tempo certo)
+const P = {};
+function monta(k){ const f = $('#pl-'+k); if (!f.src) f.src = f.dataset.src; liga(k); }
+function liga(k){ if (P[k] || !(window.YT && YT.Player)) return; try { P[k] = new YT.Player('pl-'+k); } catch(e){} }
+window.onYouTubeIframeAPIReady = () => { document.querySelectorAll('iframe[id^="pl-"]').forEach(f => { if (f.src) liga(f.id.slice(3)); }); };
+function pula(k, s){
+  monta(k); const p = P[k];
+  if (p && typeof p.seekTo === 'function') { try { p.seekTo(s, true); p.playVideo(); } catch(e){ recarrega(k,s); } }
+  else recarrega(k, s);
+  marca(k, s);
+  if (window.innerWidth <= 980) $('#pl-'+k).scrollIntoView({behavior:'smooth', block:'center'});
+}
+function recarrega(k, s){ const f = $('#pl-'+k); f.src = f.dataset.src + '&start=' + s + '&autoplay=1'; delete P[k]; setTimeout(() => liga(k), 800); }
+function marca(k, t){
+  const lis = [...document.querySelectorAll('#'+k+' .caps li')]; let j = -1;
+  lis.forEach((li,n) => { if (+li.dataset.s <= t + 0.5) j = n; });
+  lis.forEach((li,n) => li.classList.toggle('now', n === j));
+  if (j >= 0) $('#ag-'+k).textContent = '▶ Agora: ' + lis[j].querySelector('.cp span:last-child').textContent;
+}
+setInterval(() => { const k = TELAS[cur][0], p = P[k]; if (p && typeof p.getCurrentTime === 'function') { try { const st = p.getPlayerState(); if (st === 1 || st === 2) marca(k, p.getCurrentTime()); } catch(e){} } }, 1000);
+function copia(k, s){
+  const a = AULAS[+k.slice(1)-1], base = location.protocol.startsWith('http') ? location.origin + location.pathname : 'https://www.youtube.com/watch?v=' + a.id;
+  const url = location.protocol.startsWith('http') ? base + '#' + k + (s >= 0 ? '-' + s : '') : base + (s >= 0 ? '&t=' + s + 's' : '');
+  const ok = () => toast(s >= 0 ? 'Link do trecho copiado' : 'Link da aula copiado');
+  try { navigator.clipboard.writeText(url).then(ok, () => prompt('Copie o link:', url)); } catch(e){ prompt('Copie o link:', url); }
+}
+
+// Busca
+$('#sug').innerHTML = SUGESTOES.map(s => `<button>${esc(s)}</button>`).join('');
+$('#sug').onclick = e => { const b = e.target.closest('button'); if (b) { $('#q').value = b.textContent; buscar(); } };
+$('#q').oninput = buscar;
+function realca(txt, q){ if (!q) return esc(txt); const n = norm(txt), i = n.indexOf(q); return i < 0 ? esc(txt) : esc(txt.slice(0,i)) + '<mark>' + esc(txt.slice(i, i+q.length)) + '</mark>' + esc(txt.slice(i+q.length)); }
+function buscar(){
+  const q = norm($('#q').value.trim()); let tot = 0;
+  const h = AULAS.map((a,i) => { const k = 'a'+(i+1); const l = a.cap.filter(c => !q || norm(c[1]+' '+a.t).includes(q)); tot += l.length; if (!l.length) return '';
+    return `<div class="rg"><div class="rh" onclick="go('${k}')"><img loading="lazy" src="https://i.ytimg.com/vi/${a.id}/mqdefault.jpg" alt=""><div><b>Aula ${i+1} · ${esc(a.t)}</b><small>${l.length} de ${a.cap.length} assuntos · ${a.dur}</small></div></div><div class="rl">${l.map(c => `<button onclick="go('${k}');pula('${k}',${secs(c[0])})"><span class="tm">${c[0]}</span><span>${realca(c[1], q)}</span></button>`).join('')}</div></div>`; }).join('');
+  $('#res').innerHTML = tot ? h : '<div class="empty">Nenhum assunto encontrado. Tente outra palavra.</div>';
+}
+buscar();
+
+// Abertura (aceita #a3 ou #a3-245 para abrir a aula no trecho)
+const m0 = location.hash.slice(1).match(/^(\w+?)(?:-(\d+))?$/), i0 = m0 ? TELAS.findIndex(t => t[0] === m0[1]) : -1;
+show(i0 < 0 ? 0 : i0, false);
+if (i0 > 0 && m0[2]) { const k = m0[1], s = +m0[2], f = $('#pl-'+k); f.src = f.dataset.src + '&start=' + s; marca(k, s); }
+</script>
+<script src="https://www.youtube.com/iframe_api" async></script>
+</body>
+</html>
